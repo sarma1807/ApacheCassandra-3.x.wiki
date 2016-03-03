@@ -2,6 +2,8 @@
 
 <b>[ Apache Cassandra 3.3 | cqlsh 5.0.1 | CQL spec 3.4.0 ]</b>
 
+<br>
+
 <table border=1>
 <tr> <td colspan=2> <b> KEYSPACE : system </b> <br> replication_class = LocalStrategy <br> replication_factor = NONE </td> </tr>
 <tr> <td align=center> <b> Table Name </b> </td> <td align=center> <b> Description </b> </td> </tr>
@@ -61,7 +63,7 @@
 
 <br>
 
-<table border=1>
+<table>
 <tr> <td colspan=2> <b> KEYSPACE : system_traces </b> <br> replication_class = SimpleStrategy <br> replication_factor = 2 </td> </tr>
 <tr> <td align=center> <b> Table Name </b> </td> <td align=center> <b> Description </b> </td> </tr>
 <tr> <td> system_traces.events </td> <td> tracing events </td> </tr>
