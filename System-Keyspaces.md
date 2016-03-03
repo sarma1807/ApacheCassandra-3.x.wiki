@@ -3,7 +3,7 @@
 <b>[ Apache Cassandra 3.3 | cqlsh 5.0.1 | CQL spec 3.4.0 ]</b>
 
 <table border=1>
-<tr> <td colspan=2> KEYSPACE : system <br> replication_class = LocalStrategy <br> replication_factor = NONE </td> </tr>
+<tr> <td colspan=2> <b> KEYSPACE : system </b> <br> replication_class = LocalStrategy <br> replication_factor = NONE </td> </tr>
 <tr> <td align=center> <b> Table Name </b> </td> <td align=center> <b> Description </b> </td> </tr>
 <tr> <td> system.available_ranges </td> <td> available keyspace/ranges during bootstrap/replace that are ready to be served </td> </tr>
 <tr> <td> system.batches </td> <td> batches awaiting replay </td> </tr>
@@ -25,7 +25,7 @@
 <br>
 
 <table border=1>
-<tr> <td colspan=2> KEYSPACE : system_auth <br> replication_class = SimpleStrategy <br> replication_factor = 1 </td> </tr>
+<tr> <td colspan=2> <b> KEYSPACE : system_auth </b> <br> replication_class = SimpleStrategy <br> replication_factor = 1 </td> </tr>
 <tr> <td align=center> <b> Table Name </b> </td> <td align=center> <b> Description </b> </td> </tr>
 <tr> <td> system_auth.resource_role_permissons_index </td> <td> index of db roles with permissions granted on a resource </td> </tr>
 <tr> <td> system_auth.role_members </td> <td> role memberships lookup table </td> </tr>
@@ -36,7 +36,7 @@
 <br>
 
 <table border=1>
-<tr> <td colspan=2> KEYSPACE : system_distributed <br> replication_class = SimpleStrategy <br> replication_factor = 3 </td> </tr>
+<tr> <td colspan=2> <b> KEYSPACE : system_distributed </b> <br> replication_class = SimpleStrategy <br> replication_factor = 3 </td> </tr>
 <tr> <td align=center> <b> Table Name </b> </td> <td align=center> <b> Description </b> </td> </tr>
 <tr> <td> system_distributed.parent_repair_history </td> <td> Repair history </td> </tr>
 <tr> <td> system_distributed.repair_history </td> <td> Repair history </td> </tr>
@@ -45,7 +45,7 @@
 <br>
 
 <table border=1>
-<tr> <td colspan=2> KEYSPACE : system_schema <br> replication_class = LocalStrategy <br> replication_factor = NONE </td> </tr>
+<tr> <td colspan=2> <b> KEYSPACE : system_schema </b> <br> replication_class = LocalStrategy <br> replication_factor = NONE </td> </tr>
 <tr> <td align=center> <b> Table Name </b> </td> <td align=center> <b> Description </b> </td> </tr>
 <tr> <td> system_schema.aggregates </td> <td> user defined aggregate definitions </td> </tr>
 <tr> <td> system_schema.columns </td> <td> column definitions </td> </tr>
@@ -62,7 +62,7 @@
 <br>
 
 <table border=1>
-<tr> <td colspan=2> KEYSPACE : system_traces <br> replication_class = SimpleStrategy <br> replication_factor = 2 </td> </tr>
+<tr> <td colspan=2> <b> KEYSPACE : system_traces </b> <br> replication_class = SimpleStrategy <br> replication_factor = 2 </td> </tr>
 <tr> <td align=center> <b> Table Name </b> </td> <td align=center> <b> Description </b> </td> </tr>
 <tr> <td> system_traces.events </td> <td> tracing events </td> </tr>
 <tr> <td> system_traces.sessions </td> <td> tracing sessions </td> </tr>
