@@ -4,7 +4,7 @@
 
 <br>
 
-<table border=1>
+<table>
 <tr> <td colspan=2> <b> KEYSPACE : system </b> <br> replication_class = LocalStrategy <br> replication_factor = NONE </td> </tr>
 <tr> <td align=center> <b> Table Name </b> </td> <td align=center> <b> Description </b> </td> </tr>
 <tr> <td> system.available_ranges </td> <td> available keyspace/ranges during bootstrap/replace that are ready to be served </td> </tr>
@@ -26,7 +26,7 @@
 
 <br>
 
-<table border=1>
+<table>
 <tr> <td colspan=2> <b> KEYSPACE : system_auth </b> <br> replication_class = SimpleStrategy <br> replication_factor = 1 </td> </tr>
 <tr> <td align=center> <b> Table Name </b> </td> <td align=center> <b> Description </b> </td> </tr>
 <tr> <td> system_auth.resource_role_permissons_index </td> <td> index of db roles with permissions granted on a resource </td> </tr>
@@ -37,8 +37,8 @@
 
 <br>
 
-<table border=1>
-<tr> <td colspan=2> <b> KEYSPACE : system_distributed </b> <br> replication_class = SimpleStrategy <br> replication_factor = 3 </td> </tr>
+<table>
+<tr> <td colspan=2> <b> KEYSPACE : system_distributed </b> <br> replication_class = SimpleStrategy / NetworkTopologyStrategy <br> replication_factor = 3 </td> </tr>
 <tr> <td align=center> <b> Table Name </b> </td> <td align=center> <b> Description </b> </td> </tr>
 <tr> <td> system_distributed.parent_repair_history </td> <td> Repair history </td> </tr>
 <tr> <td> system_distributed.repair_history </td> <td> Repair history </td> </tr>
@@ -46,7 +46,7 @@
 
 <br>
 
-<table border=1>
+<table>
 <tr> <td colspan=2> <b> KEYSPACE : system_schema </b> <br> replication_class = LocalStrategy <br> replication_factor = NONE </td> </tr>
 <tr> <td align=center> <b> Table Name </b> </td> <td align=center> <b> Description </b> </td> </tr>
 <tr> <td> system_schema.aggregates </td> <td> user defined aggregate definitions </td> </tr>
